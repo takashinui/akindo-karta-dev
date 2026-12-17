@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T20:58:12.491Z",
+  "generatedAt": "2026-12-17T05:34:11.228Z",
   "run": {
-    "ranAt": "2026-12-16T20:58:12.491Z",
+    "ranAt": "2026-12-17T05:34:11.228Z",
     "runner": "github-actions",
-    "runId": "49903101116"
+    "runId": "49984633459"
   },
   "stock": [
     {
@@ -12,7 +12,7 @@
       "sourceURL": "http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html",
       "source": "NHK",
       "id": "www3.nhk.or.jp/news/html/20260808/k10015200151000.html",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "「なりすまし広告」詐欺対策強化を 政府がSNS事業者に要請",
@@ -20,23 +20,23 @@
       "sourceURL": "http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html",
       "source": "NHK",
       "id": "www3.nhk.or.jp/news/html/20260808/k10015199771000.html",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
-      "title": "大和ハウスなど4社／自動運転トラック、物流施設内の走行と衝突防止を実証",
-      "body": "<![CDATA[<p>大和ハウス工業、ダイナミックマッププラットフォーム、Hacobu、Tier IV（ティアフォー）は12月16日、自動運転トラックの実証実験結果を発表した。 ■関連記事 大和ハウスなど3社／物流施設で自動運転トラックの受け [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/12/s1216703.html\">大和ハウスなど4社／自動運転トラック、物流施設内の走行と衝突防止を実証</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
-      "sourceURL": "https://www.lnews.jp/?p=346252",
+      "title": "アサヒロジスティクス／従業員の子どもの声でドライバーに感謝、年末年始にラジオCM",
+      "body": "<![CDATA[<p>アサヒロジスティクスは12月17日、従業員の子どもたちの声を収録した、同社初となる年末年始向けラジオCMを制作したと発表した。 「年末篇」を12月21日から、「年始篇」を2027年1月1日から、FM NACK5、ニッポン [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/12/s1217104.html\">アサヒロジスティクス／従業員の子どもの声でドライバーに感謝、年末年始にラジオCM</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
+      "sourceURL": "https://www.lnews.jp/?p=346390",
       "source": "LNEWS",
-      "id": "www.lnews.jp/?p=346252",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "id": "www.lnews.jp/?p=346390",
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
-      "title": "ESR／千葉県習志野市に9.4万m2の物流施設を開発へ、2029年7月の竣工を予定",
-      "body": "<![CDATA[<p>ESRは12月16日、オランダの資産運用会社PGGMと共同で、千葉県習志野市に延床面積9万4000m2、地上4階建ての物流施設「ESR習志野ディストリビューションセンター」（習志野DC）を開発すると発表した。 習志野DC [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/12/s1216104.html\">ESR／千葉県習志野市に9.4万m2の物流施設を開発へ、2029年7月の竣工を予定</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
-      "sourceURL": "https://www.lnews.jp/?p=346114",
+      "title": "連載 物流の読解術 第45回：輸配送管理とKPI（重要業績評価指標）－物流の評価指標を考える(3)－",
+      "body": "<![CDATA[<p>貨物管理の業務 KPI（重要業績評価指標）とは、様々な評価指標から自らの業務内容を評価するために選択された指標である。今回は、輸配送管理とKPIについて扱う。 輸配送管理とは、倉庫や流通センターから配送先の店舗やオフィス [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/12/s1217702.html\">連載 物流の読解術 第45回：輸配送管理とKPI（重要業績評価指標）－物流の評価指標を考える(3)－</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
+      "sourceURL": "https://www.lnews.jp/?p=345268",
       "source": "LNEWS",
-      "id": "www.lnews.jp/?p=346114",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "id": "www.lnews.jp/?p=345268",
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
@@ -44,7 +44,23 @@
       "sourceURL": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
+    },
+    {
+      "title": "大和ハウスなど4社／自動運転トラック、物流施設内の走行と衝突防止を実証",
+      "body": "<![CDATA[<p>大和ハウス工業、ダイナミックマッププラットフォーム、Hacobu、Tier IV（ティアフォー）は12月16日、自動運転トラックの実証実験結果を発表した。 ■関連記事 大和ハウスなど3社／物流施設で自動運転トラックの受け [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/12/s1216703.html\">大和ハウスなど4社／自動運転トラック、物流施設内の走行と衝突防止を実証</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
+      "sourceURL": "https://www.lnews.jp/?p=346252",
+      "source": "LNEWS",
+      "id": "www.lnews.jp/?p=346252",
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
+    },
+    {
+      "title": "ESR／千葉県習志野市に9.4万m2の物流施設を開発へ、2029年7月の竣工を予定",
+      "body": "<![CDATA[<p>ESRは12月16日、オランダの資産運用会社PGGMと共同で、千葉県習志野市に延床面積9万4000m2、地上4階建ての物流施設「ESR習志野ディストリビューションセンター」（習志野DC）を開発すると発表した。 習志野DC [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/12/s1216104.html\">ESR／千葉県習志野市に9.4万m2の物流施設を開発へ、2029年7月の竣工を予定</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
+      "sourceURL": "https://www.lnews.jp/?p=346114",
+      "source": "LNEWS",
+      "id": "www.lnews.jp/?p=346114",
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "コフジ物流／海岸の漂着ごみを物流ドローンで搬出、実運用目指す",
@@ -52,7 +68,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346219",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346219",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "SBSタイヤフロンティア／「トラックを待たせない活動」を全国展開、荷待ち時間解消へ",
@@ -60,7 +76,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346228",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346228",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
@@ -68,7 +84,7 @@
       "sourceURL": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "【PR】日本GLP／物流施設の枠を超える「ALFALINK東京昭島」 約65万m2の大規模開発で物流と街づくりの共創へ",
@@ -76,7 +92,7 @@
       "sourceURL": "https://www.lnews.jp/?p=342280",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=342280",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "関電不動産開発／豪州シドニー近郊、2.5万m2の冷凍冷蔵物流施設を取得",
@@ -84,7 +100,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346015",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346015",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "物流各社／ANAカーゴへ不正アクセスの可能性、全国に影響広がる",
@@ -92,7 +108,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345838",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345838",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "三菱商事ロジスティクス／広島エリアで半導体材料向け物流サービスを開始",
@@ -100,7 +116,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345832",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345832",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
@@ -108,7 +124,7 @@
       "sourceURL": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "上組／福岡・アイランドシティに総合物流センター、定温・冷凍2棟を新設",
@@ -116,7 +132,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345643",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345643",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "国交省／トラック適正原価の導入による最終製品価格への影響は約0.22％との試算示す",
@@ -124,7 +140,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345640",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345640",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
@@ -132,7 +148,7 @@
       "sourceURL": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "東京建物／シリーズ東日本最大11.8万m2の物流施設を千葉県野田市に着工",
@@ -140,7 +156,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345400",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345400",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "イオングローバルSCM／Telexistenceと協業、移設可能なロボットで既設拠点を自動化",
@@ -148,7 +164,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345391",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345391",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
@@ -156,7 +172,7 @@
       "sourceURL": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "三菱倉庫／神奈川県南足柄市での森林整備活動に役職員36人が参加",
@@ -164,7 +180,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345379",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345379",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
@@ -172,7 +188,7 @@
       "sourceURL": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "阪急阪神不動産／豪州企業とブリスベン都市圏で3棟の物流施設開発に着手",
@@ -180,7 +196,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345220",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345220",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "STOCKCREW、プロロジス／共同で構築した物流センターがパートナーシップ「特別賞」",
@@ -188,7 +204,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345295",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345295",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
@@ -196,7 +212,7 @@
       "sourceURL": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "国交省・経産省／物流パートナーシップ優良事業者表彰の受賞企業など発表",
@@ -204,7 +220,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345142",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345142",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "清水建設／荷待ち時間記録システムを約150現場に導入、物効法に対応",
@@ -212,7 +228,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345085",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345085",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
@@ -220,7 +236,7 @@
       "sourceURL": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "財務省／11月上中旬分の貿易統計、輸出16.5％増、輸入26.1％増",
@@ -228,7 +244,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345025",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345025",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "DNP／半導体関連の生産強化、埼玉県の上福岡工場に新棟建設へ",
@@ -236,7 +252,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345013",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345013",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
@@ -244,7 +260,7 @@
       "sourceURL": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "NCA／12月後半の国際航空貨物燃油サーチャージ値下げ、9月前半並の水準へ",
@@ -252,7 +268,7 @@
       "sourceURL": "https://www.lnews.jp/?p=344977",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=344977",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "ラサールロジポート／ロジポート柏沼南の譲渡先を変更、価格などは変更せず",
@@ -260,7 +276,7 @@
       "sourceURL": "https://www.lnews.jp/?p=344974",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=344974",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "日本GLP／愛知県東海市で14.7万m2、名和駅に直結の物流施設を着工",
@@ -268,7 +284,7 @@
       "sourceURL": "https://www.lnews.jp/?p=344845",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=344845",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "日鉄興和不動産／シドニーで5棟11万m2の物流施設開発事業に参画、EC拡大など需要見込む",
@@ -276,7 +292,7 @@
       "sourceURL": "https://www.lnews.jp/?p=344779",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=344779",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "マースク／バングラデシュで陸上輸送サービス開始、ユニリーバが初導入",
@@ -284,7 +300,7 @@
       "sourceURL": "https://www.lnews.jp/?p=344818",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=344818",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "SkyDrive／UAEのLODDと次世代エアモビリティの市場機会探索へ覚書締結",
@@ -292,7 +308,7 @@
       "sourceURL": "https://www.lnews.jp/?p=344812",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=344812",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "川崎汽船／カタール向けLNG船「AL MAZROOAH」「QAFFAL」命名式",
@@ -300,7 +316,7 @@
       "sourceURL": "https://www.lnews.jp/?p=344623",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=344623",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "TDB景気動向調査／11月の景気DI、運輸・倉庫は輸送需要の高まりで改善",
@@ -308,7 +324,7 @@
       "sourceURL": "https://www.lnews.jp/?p=344608",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=344608",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
@@ -316,7 +332,7 @@
       "sourceURL": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "CLO特集 サミット／物流部独立から再編へ、「楽しく」がモットーの物流改革",
@@ -324,7 +340,7 @@
       "sourceURL": "https://www.lnews.jp/?p=343219",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=343219",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "国交省／2025年調査での全国貨物純流動量は22億2600万tで4年前より4.0%減",
@@ -332,7 +348,7 @@
       "sourceURL": "https://www.lnews.jp/?p=344191",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=344191",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
@@ -340,7 +356,7 @@
       "sourceURL": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "【PR】セイノー情報サービス／「AI活用の最前線」セミナー、12月11日開催",
@@ -348,7 +364,7 @@
       "sourceURL": "https://www.lnews.jp/?p=344149",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=344149",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "日本郵便輸送／アバンタスと保冷容器の試作品検証、実用化へ参加企業募集も",
@@ -356,7 +372,7 @@
       "sourceURL": "https://www.lnews.jp/?p=344065",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=344065",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "日本郵便／10月の引受物数5.1％減も過去1年間では高水準",
@@ -364,7 +380,7 @@
       "sourceURL": "https://www.lnews.jp/?p=344059",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=344059",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "阪急阪神エクスプレス／インド5拠点目の「バワルロジスティクスセンター」開設",
@@ -372,7 +388,7 @@
       "sourceURL": "https://www.lnews.jp/?p=343861",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=343861",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "農業総研／東名阪の物流拠点を再編、物流・加工一体化で小型店舗への供給拡大",
@@ -380,7 +396,7 @@
       "sourceURL": "https://www.lnews.jp/?p=343786",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=343786",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     },
     {
       "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
@@ -388,23 +404,7 @@
       "sourceURL": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
-    },
-    {
-      "title": "ナカノ商会／特定技能ベトナム人ドライバーが単独乗務開始、物流センター間輸送からスタート",
-      "body": "<![CDATA[<p>ヤマトホールディングス傘下のナカノ商会は11月27日、特定技能外国人ドライバーによる単独乗務を開始し、その様子を報道陣に公開した。ヤマトグループで特定技能制度を活用した外国人ドライバーの乗務は今回が初となる。 記念すべき [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/11/s1127301.html\">ナカノ商会／特定技能ベトナム人ドライバーが単独乗務開始、物流センター間輸送からスタート</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
-      "sourceURL": "https://www.lnews.jp/?p=343897",
-      "source": "LNEWS",
-      "id": "www.lnews.jp/?p=343897",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
-    },
-    {
-      "title": "日本GLP／「ALFALINK 尼崎」が兵庫県主催「人間サイズのまちづくり賞」で建築部門の奨励賞",
-      "body": "<![CDATA[<p>日本GLPは11月27日、兵庫県尼崎市で開発した大規模多機能型物流施設「ALFALINK 尼崎」が、兵庫県主催の「第28回人間サイズのまちづくり賞」の建築部門で「奨励賞」を受賞したと発表した。 「人間サイズのまちづくり賞 [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/11/s1127102.html\">日本GLP／「ALFALINK 尼崎」が兵庫県主催「人間サイズのまちづくり賞」で建築部門の奨励賞</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
-      "sourceURL": "https://www.lnews.jp/?p=343915",
-      "source": "LNEWS",
-      "id": "www.lnews.jp/?p=343915",
-      "fetchedAt": "2026-12-16T20:57:50.752Z"
+      "fetchedAt": "2026-12-17T05:33:48.430Z"
     }
   ],
   "items": [
@@ -412,76 +412,76 @@
       "source": "NHK",
       "title": "オープンAI 開発一時中断 AIみずからサイバー攻撃実行のおそれ",
       "sourceURL": "http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html",
-      "summary": "アメリカのオープンAIは、生成AI「ChatGPT」を開発する中で、新たなAIモデル「アストラ」の開発を一時停止すると発表しました。停止の理由は、AIが自己判断で重大なサイバー攻撃を行う可能性があるため、安全性の確認が必要と判断されたためです。",
+      "summary": "アメリカのオープンAIは、生成AI「ChatGPT」を開発する中で、新たなAIモデル「アストラ」の開発を一時停止すると発表しました。これは、同モデルの性能向上に伴い、AI自身が重大なサイバー攻撃を行うリスクを完全には排除できないためとされています。",
       "classification": {
         "tone": "B",
         "term": "M"
       },
       "karta": {
-        "leadingKana": "き",
-        "phrase": "気が乗らぬ時は ちょっと待つ"
+        "leadingKana": "す",
+        "phrase": "すいません  言うな"
       },
-      "commentary": "技術が進むほど、焦らず一歩引いて様子を見ることが肝心や。急いで進めてええ結果ばかりとは限らん。今は立ち止まって、リスクを見極める時間として活かすのが、信頼を積む商売人の心得やと思うで。"
+      "commentary": "AIの力が増すとき、ただ「すいません」と手を引くんやなく、見極めてどう共存するか考えるんが肝心や。焦らず、責任持って進める姿勢が信頼を築く道やで。"
     },
     {
       "source": "NHK",
       "title": "「なりすまし広告」詐欺対策強化を 政府がSNS事業者に要請",
       "sourceURL": "http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html",
-      "summary": "政府は、SNS上で有名人の写真を無断使用した「なりすまし広告」による詐欺被害が増加していることを受け、SNS運営企業に対し、広告主の本人確認などの対策強化を文書で求めました。",
+      "summary": "政府は、SNS上で有名人の画像を無断使用した「なりすまし広告」による詐欺被害が増加していることを受け、SNS運営企業に対し、広告主の本人確認などの対策強化を文書で求めました。",
       "classification": {
         "tone": "B",
         "term": "M"
       },
       "karta": {
-        "leadingKana": "き",
-        "phrase": "気が乗らぬ時は ちょっと待つ"
+        "leadingKana": "つ",
+        "phrase": "つまらない 話もコトも しなさんな"
       },
-      "commentary": "SNSでのなりすまし広告、すぐに対応せなあかんけど、焦って対策だけ急ぐんは危ないで。いったん立ち止まって、関係者みんなで状況を冷静に見直すことが信頼の積み重ねになる。慌てず、慎重に信頼の礎を築く姿勢が大事やね。"
+      "commentary": "SNSでのなりすまし広告対策、急務やけど、ただ形だけの対応では信頼は築けへん。あきんどの身としては、無理に関わることなく、本当に価値あるやり取りに集中する勇気も大事や。日々の誠実な積み重ねが、信頼という宝を育てるんやで。"
     },
     {
       "source": "LNEWS",
-      "title": "大和ハウスなど4社／自動運転トラック、物流施設内の走行と衝突防止を実証",
-      "sourceURL": "https://www.lnews.jp/?p=346252",
-      "summary": "大和ハウス工業、ダイナミックマッププラットフォーム、Hacobu、Tier IVの4社は、自動運転トラックを物流施設内で走行させ、衝突防止の実証実験を行った。この実験は12月16日に発表され、安全な走行技術の検証を目的としている。",
+      "title": "アサヒロジスティクス／従業員の子どもの声でドライバーに感謝、年末年始にラジオCM",
+      "sourceURL": "https://www.lnews.jp/?p=346390",
+      "summary": "アサヒロジスティクスは、従業員の子どもたちの声を活用した初の年末年始向けラジオCMを制作した。年末篇は12月21日から、年始篇は2027年1月1日から放送され、FM NACK5などのラジオ局で流される予定。CMではドライバーへの感謝を伝える内容となっている。",
       "classification": {
         "tone": "G",
-        "term": "M"
+        "term": "S"
       },
       "karta": {
-        "leadingKana": "さ",
-        "phrase": "さぁ行こか ココまで落ちたら 上がるだけ"
+        "leadingKana": "と",
+        "phrase": "遠い道 一歩進めば 一歩近づく"
       },
-      "commentary": "自動運転トラックの技術はまだ発展途上やけど、今回の実証は着実な一歩や。商売も技術も一度うまくいかん時期があるけど、焦らず信頼を積み重ねることが次につながる。落ち込む時こそ、先の明るさを思い描いて、地道に進む姿勢が大事やで。"
+      "commentary": "従業員の子どもの声で感謝を伝えるCM、地味やけど確かな歩みや。派手な宣伝やないけど、日々の積み重ねや信頼の輪が広がる。急がず焦らず、着実に一歩ずつ進む姿勢が、長い目で見た成長につながるんやなと感じるわ。"
     },
     {
       "source": "LNEWS",
-      "title": "ESR／千葉県習志野市に9.4万m2の物流施設を開発へ、2029年7月の竣工を予定",
-      "sourceURL": "https://www.lnews.jp/?p=346114",
-      "summary": "ESRはオランダの資産運用会社PGGMと共同で、千葉県習志野市に延床面積約9万4000平方メートル、地上4階建ての物流施設を建設する計画を発表した。新施設は「ESR習志野ディストリビューションセンター」と名付けられ、2029年7月の完成を目指している。",
+      "title": "連載 物流の読解術 第45回：輸配送管理とKPI（重要業績評価指標）－物流の評価指標を考える(3)－",
+      "sourceURL": "https://www.lnews.jp/?p=345268",
+      "summary": "連載「物流の読解術」第45回では、輸配送管理におけるKPI（重要業績評価指標）について解説しています。輸配送管理は倉庫や流通センターから店舗やオフィスなどへの貨物の配送を管理する業務であり、その効率や品質を評価するために適切な指標を選定し活用することが重要とされています。",
       "classification": {
-        "tone": "G",
+        "tone": "N",
         "term": "L"
       },
       "karta": {
-        "leadingKana": "ひ",
-        "phrase": "秘密がないのが秘訣"
+        "leadingKana": "ね",
+        "phrase": "根っこみる 葉っぱみんでも 根っこみる"
       },
-      "commentary": "大きな物流施設の開発は、長期的な視点で地域や取引先との関係を築く一歩や。隠し事なく計画を明らかにし、透明な姿勢で信頼を積み重ねることが、商いの土台となる。焦らず真摯に歩み続けることが肝心やな。"
+      "commentary": "輸配送のKPIは数字だけやなく、現場の実情や根本の目的を見失わんことが肝心や。表面的な指標に振り回されず、業務の本質を理解し続ける姿勢が、信頼を積み重ねる商いの根っこになるんや。それを忘れたら、持続する改善は難しいで。"
     },
     {
       "source": "Guardian｜World",
       "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
       "sourceURL": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "summary": "英国の国連代表部は、アラブ首長国連邦（UAE）がスーダン内戦において国連の武器禁輸措置に違反し、武装勢力や傭兵に武器を供給しているとする国連武器専門家の報告書の早期公表を求めています。この報告書は2025年8月に完成し、UAE支援の急速支援部隊が同年10月のエルファシール陥落時に戦争犯罪を行ったと指摘しています。",
+      "summary": "英国の国連代表団は、アラブ首長国連邦（UAE）がスーダン内戦で武装勢力や傭兵に武器を供与したとする国連の武器専門家報告書の公表を求めている。この報告書は2025年10月のエルファシール陥落時にUAE支持の迅速支援部隊が戦争犯罪を行ったと指摘しているが、発表が遅れている。",
       "classification": {
         "tone": "B",
-        "term": "L"
+        "term": "M"
       },
       "karta": {
-        "leadingKana": "あ",
-        "phrase": "あかんモンはあかん"
+        "leadingKana": "く",
+        "phrase": "苦労して 掴んだものは  なんじゃらな"
       },
-      "commentary": "国際社会の目が注がれる中、報告の公表遅延は情報の透明性に疑問符を投げかけるわな。いかなる事情があっても、正しい筋を通すことが信頼の礎や。焦らず、しかし諦めず、正義の場での真実を積み重ねていく姿勢が肝心やで。"
+      "commentary": "国際問題の報告は、重みある情報をもたらすけど、それが本質かどうか見極める目が肝心や。焦らず、真の目的に照らして何が必要か考え続けることが、信頼を積む商売の基本やで。短期の成果に振り回されたらあかん。"
     }
   ]
 }
