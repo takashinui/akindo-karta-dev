@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T22:46:58.781Z",
+  "generatedAt": "2026-12-24T05:48:29.734Z",
   "run": {
-    "ranAt": "2026-12-23T22:46:58.781Z",
+    "ranAt": "2026-12-24T05:48:29.734Z",
     "runner": "github-actions",
-    "runId": "51456488080"
+    "runId": "51520760817"
   },
   "stock": [
     {
@@ -12,7 +12,7 @@
       "sourceURL": "http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html",
       "source": "NHK",
       "id": "www3.nhk.or.jp/news/html/20260808/k10015200151000.html",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.669Z"
     },
     {
       "title": "「なりすまし広告」詐欺対策強化を 政府がSNS事業者に要請",
@@ -20,23 +20,23 @@
       "sourceURL": "http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html",
       "source": "NHK",
       "id": "www3.nhk.or.jp/news/html/20260808/k10015199771000.html",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
-      "title": "グリーン物流パートナーシップ会議／モスフードサービス、鈴与などの物流改革を表彰",
-      "body": "<![CDATA[<p>国土交通省と経済産業省などは12月23日、東京都千代田区の砂防会館で「2026年度グリーン物流パートナーシップ会議・物流パートナーシップ優良事業者表彰」を開催した。 ■関連記事 国交省・経産省／物流パートナーシップ優良事 [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/12/s1223104.html\">グリーン物流パートナーシップ会議／モスフードサービス、鈴与などの物流改革を表彰</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
-      "sourceURL": "https://www.lnews.jp/?p=347305",
+      "title": "サカイ引越センター／北海道新得町とゼロカーボンシティ宣言の推進に関する協定締結",
+      "body": "<![CDATA[<p>サカイ引越センター（大阪府堺市）は12月24日、北海道新得町とゼロカーボンシティ宣言の推進に関する協定を締結した。 両者が連携・協力し、豊かな自然環境の維持と経済社会の発展を通じて、「環境に配慮した持続可能なまち、新得町 [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/12/s1224505.html\">サカイ引越センター／北海道新得町とゼロカーボンシティ宣言の推進に関する協定締結</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
+      "sourceURL": "https://www.lnews.jp/?p=379058",
       "source": "LNEWS",
-      "id": "www.lnews.jp/?p=347305",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "id": "www.lnews.jp/?p=379058",
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
-      "title": "LNEWS／2026年の年間ニュース記事アクセスランキング発表",
-      "body": "<![CDATA[<p>LNEWSが2026年に掲載したニュース記事のうち、アクセス数が多かったトップ10をまとめて紹介する。 （集計期間：2026年1月1日～2026年12月22日、Googleアナリティクス4調べ） LNEWSは、創刊から2 [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/12/s1223702.html\">LNEWS／2026年の年間ニュース記事アクセスランキング発表</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
-      "sourceURL": "https://www.lnews.jp/?p=347209",
+      "title": "国交省／運行管理業務の一元化で規制緩和、営業所間の兼務容認へ",
+      "body": "<![CDATA[<p>国土交通省は12月23日、運送事業者の運行管理業務の一元化に関する通達改正案を公表し、意見募集を開始した。複数の営業所で運行管理業務を一元化する際の運行管理者の選任要件を緩和し、営業所間での兼務を認めることで、運行管理業 [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/12/s1224103.html\">国交省／運行管理業務の一元化で規制緩和、営業所間の兼務容認へ</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
+      "sourceURL": "https://www.lnews.jp/?p=379056",
       "source": "LNEWS",
-      "id": "www.lnews.jp/?p=347209",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "id": "www.lnews.jp/?p=379056",
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
@@ -44,7 +44,23 @@
       "sourceURL": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
+    },
+    {
+      "title": "グリーン物流パートナーシップ会議／モスフードサービス、鈴与などの物流改革を表彰",
+      "body": "<![CDATA[<p>国土交通省と経済産業省などは12月23日、東京都千代田区の砂防会館で「2026年度グリーン物流パートナーシップ会議・物流パートナーシップ優良事業者表彰」を開催した。 ■関連記事 国交省・経産省／物流パートナーシップ優良事 [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/12/s1223104.html\">グリーン物流パートナーシップ会議／モスフードサービス、鈴与などの物流改革を表彰</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
+      "sourceURL": "https://www.lnews.jp/?p=347305",
+      "source": "LNEWS",
+      "id": "www.lnews.jp/?p=347305",
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
+    },
+    {
+      "title": "LNEWS／2026年の年間ニュース記事アクセスランキング発表",
+      "body": "<![CDATA[<p>LNEWSが2026年に掲載したニュース記事のうち、アクセス数が多かったトップ10をまとめて紹介する。 （集計期間：2026年1月1日～2026年12月22日、Googleアナリティクス4調べ） LNEWSは、創刊から2 [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/12/s1223702.html\">LNEWS／2026年の年間ニュース記事アクセスランキング発表</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
+      "sourceURL": "https://www.lnews.jp/?p=347209",
+      "source": "LNEWS",
+      "id": "www.lnews.jp/?p=347209",
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
@@ -52,7 +68,7 @@
       "sourceURL": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "JR貨物／11月の鉄道コンテナ輸送量4.2％減、車扱3.4％増",
@@ -60,7 +76,7 @@
       "sourceURL": "https://www.lnews.jp/?p=347269",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=347269",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "WEAV／生鮮品の中継輸送で新会社設立、複数社の定期便を組み合わせ",
@@ -68,7 +84,7 @@
       "sourceURL": "https://www.lnews.jp/?p=347254",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=347254",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "US homeland security orders Somali refugees to leave country or be deported",
@@ -76,7 +92,7 @@
       "sourceURL": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "【PR】日本GLP／「ALFALINK川崎扇島」でコールドチェーン再構築へ 共創で保管能力不足と物流非効率を解消",
@@ -84,7 +100,7 @@
       "sourceURL": "https://www.lnews.jp/?p=344101",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=344101",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "三井不動産／台湾で初、ALPと共同で桃園市に次世代物流施設「OMEGA」開発へ",
@@ -92,7 +108,7 @@
       "sourceURL": "https://www.lnews.jp/?p=347074",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=347074",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
@@ -100,7 +116,7 @@
       "sourceURL": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "大和物流／仙台市泉区に6535m2の物流拠点開設、半導体関連需要に対応",
@@ -108,7 +124,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346843",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346843",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "降雪による予防的通行止め／中央道・長野道は解除、ヤマト運輸や日本郵便で配送遅延",
@@ -116,7 +132,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346768",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346768",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
@@ -124,7 +140,7 @@
       "sourceURL": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "JR貨物／東海道・山陽線など貨物列車に最大11時間の遅延",
@@ -132,7 +148,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346780",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346780",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
@@ -140,7 +156,7 @@
       "sourceURL": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "東京建物／福岡県久山町で冷凍冷蔵物流施設を着工、2028年7月竣工",
@@ -148,7 +164,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346570",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346570",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "F＆P／福島郡山LLタウンでダイセーエブリー二十四向け冷凍冷蔵物流施設を起工",
@@ -156,7 +172,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346609",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346609",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
@@ -164,7 +180,7 @@
       "sourceURL": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
@@ -172,7 +188,7 @@
       "sourceURL": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "Mujin／元テスラのイーロン・マスク氏直属幹部がグローバルCFOに就任",
@@ -180,7 +196,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346597",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346597",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "TRC／平和島自動運転協議会、新たに三和シヤッターなど6社が参画",
@@ -188,7 +204,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346591",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346591",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "日本GLP／京都府八幡市で2万m2の冷凍冷蔵物流施設を着工、地元KOYO専用に",
@@ -196,7 +212,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346474",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346474",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "CRE／埼玉県川島町に5.6万m2の用地確保、「川島IC南側地区」で物流施設開発へ",
@@ -204,7 +220,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346321",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346321",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
@@ -212,7 +228,7 @@
       "sourceURL": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "アサヒロジスティクス／従業員の子どもの声でドライバーに感謝、年末年始にラジオCM",
@@ -220,7 +236,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346390",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346390",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "連載 物流の読解術 第45回：輸配送管理とKPI（重要業績評価指標）－物流の評価指標を考える(3)－",
@@ -228,7 +244,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345268",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345268",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
@@ -236,7 +252,7 @@
       "sourceURL": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "大和ハウスなど4社／自動運転トラック、物流施設内の走行と衝突防止を実証",
@@ -244,7 +260,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346252",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346252",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "ESR／千葉県習志野市に9.4万m2の物流施設を開発へ、2029年7月の竣工を予定",
@@ -252,7 +268,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346114",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346114",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "コフジ物流／海岸の漂着ごみを物流ドローンで搬出、実運用目指す",
@@ -260,7 +276,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346219",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346219",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "SBSタイヤフロンティア／「トラックを待たせない活動」を全国展開、荷待ち時間解消へ",
@@ -268,7 +284,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346228",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346228",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
@@ -276,7 +292,7 @@
       "sourceURL": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "【PR】日本GLP／物流施設の枠を超える「ALFALINK東京昭島」 約65万m2の大規模開発で物流と街づくりの共創へ",
@@ -284,7 +300,7 @@
       "sourceURL": "https://www.lnews.jp/?p=342280",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=342280",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "関電不動産開発／豪州シドニー近郊、2.5万m2の冷凍冷蔵物流施設を取得",
@@ -292,7 +308,7 @@
       "sourceURL": "https://www.lnews.jp/?p=346015",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=346015",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "物流各社／ANAカーゴへ不正アクセスの可能性、全国に影響広がる",
@@ -300,7 +316,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345838",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345838",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "三菱商事ロジスティクス／広島エリアで半導体材料向け物流サービスを開始",
@@ -308,7 +324,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345832",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345832",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
@@ -316,7 +332,7 @@
       "sourceURL": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "上組／福岡・アイランドシティに総合物流センター、定温・冷凍2棟を新設",
@@ -324,7 +340,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345643",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345643",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "国交省／トラック適正原価の導入による最終製品価格への影響は約0.22％との試算示す",
@@ -332,7 +348,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345640",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345640",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
@@ -340,7 +356,7 @@
       "sourceURL": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "東京建物／シリーズ東日本最大11.8万m2の物流施設を千葉県野田市に着工",
@@ -348,7 +364,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345400",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345400",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "イオングローバルSCM／Telexistenceと協業、移設可能なロボットで既設拠点を自動化",
@@ -356,7 +372,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345391",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345391",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
@@ -364,7 +380,7 @@
       "sourceURL": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "三菱倉庫／神奈川県南足柄市での森林整備活動に役職員36人が参加",
@@ -372,7 +388,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345379",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345379",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
@@ -380,7 +396,7 @@
       "sourceURL": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
       "source": "Guardian｜World",
       "id": "www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     },
     {
       "title": "阪急阪神不動産／豪州企業とブリスベン都市圏で3棟の物流施設開発に着手",
@@ -388,23 +404,7 @@
       "sourceURL": "https://www.lnews.jp/?p=345220",
       "source": "LNEWS",
       "id": "www.lnews.jp/?p=345220",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
-    },
-    {
-      "title": "STOCKCREW、プロロジス／共同で構築した物流センターがパートナーシップ「特別賞」",
-      "body": "<![CDATA[<p>ネットショップを運営する事業者向けに発送代行サービスを提供するSTOCKCREWとプロロジスは12月9日、共同で取り組んだ「次世代標準物流センター構築プロジェクト」が、国土交通省と経済産業省による2026年度物流パートナ [&#8230;]</p>\nThe post <a href=\"https://www.lnews.jp/2026/12/s1209504.html\">STOCKCREW、プロロジス／共同で構築した物流センターがパートナーシップ「特別賞」</a> first appeared on <a href=\"https://www.lnews.jp\">物流（ロジスティクス）ニュース ＬＮＥＷＳ</a>.]]>",
-      "sourceURL": "https://www.lnews.jp/?p=345295",
-      "source": "LNEWS",
-      "id": "www.lnews.jp/?p=345295",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
-    },
-    {
-      "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
-      "body": "&lt;p&gt;As it opens an office in Tanzania, Ordo Iuris has issued a ‘hitlist’ survey asking for names of rights organisations across 32 African countries&lt;/p&gt;&lt;p&gt;An “extremist” legal organisation from Europe has registered a branch in Tanzania, joining a growing movement of religious conservative groups from the west looking to influence lawmakers across the African continent.&lt;/p&gt;&lt;p&gt;As one of its first activities, Ordo Iuris, a Polish thinktank that campaigns against abortion, same-sex relationships and divorce, sent out a questionnaire to contacts in at least 32 African nations asking people to name the “most active” organisations in LGBTQ+, abortion and sexual and reproductive rights advocacy, or those that “harm the family’s wellbeing in a broad sense”. One question asked for the surnames of those associated with any legal framework related to abortion.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights\"&gt;Continue reading...&lt;/a&gt;",
-      "sourceURL": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
-      "source": "Guardian｜World",
-      "id": "www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
-      "fetchedAt": "2026-12-23T22:46:25.687Z"
+      "fetchedAt": "2026-12-24T05:48:03.670Z"
     }
   ],
   "items": [
@@ -412,52 +412,67 @@
       "source": "NHK",
       "title": "オープンAI 開発一時中断 AIみずからサイバー攻撃実行のおそれ",
       "sourceURL": "http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html",
-      "summary": "アメリカのオープンAIは、生成AI「ChatGPT」を開発する中で、AIモデル「アストラ」の開発を一時停止すると発表しました。これは、AIの性能向上に伴い、AIが自主的に深刻なサイバー攻撃を行う可能性を完全には排除できないためと説明しています。",
+      "summary": "アメリカのオープンAIは、生成AI「ChatGPT」の開発企業で、AIモデル「アストラ」の開発を一時停止すると発表しました。これは、AIの性能向上に伴い、自律的に重大なサイバー攻撃を行う可能性が否定できなくなったためです。現在、安全性の確認が進められています。",
       "classification": {
         "tone": "B",
         "term": "M"
       },
       "karta": {
-        "leadingKana": "き",
-        "phrase": "気が乗らぬ時は ちょっと待つ"
+        "leadingKana": "く",
+        "phrase": "苦労して 掴んだものは  なんじゃらな"
       },
-      "commentary": "技術が進むほど、焦らず立ち止まって見直すことが大事や。急がば回れで、ちょっと待って安全を確かめる姿勢が信頼を築く。商売も同じで、焦りがリスクを呼ぶ。気になる時は無理せず、慎重に進めるのが長い目で見て良い結果につながるんやで。"
+      "commentary": "技術の進化はありがたいやけど、その力が自分らの意図を超えて動くとなると、慌てて止める判断も必要や。苦労して築いた価値が本当の目的に合ってるか、立ち止まって見直す機会と捉え、焦らず信頼を積み重ねることが大事やで。"
     },
     {
       "source": "NHK",
       "title": "「なりすまし広告」詐欺対策強化を 政府がSNS事業者に要請",
       "sourceURL": "http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html",
-      "summary": "政府は、有名人の画像を無断使用した「なりすまし広告」による詐欺被害が増加していることを受け、SNS運営会社に対して広告主の本人確認などの対策強化を文書で求めました。この要請は被害防止を目的としています。",
+      "summary": "政府は、SNS上で有名人の画像を無断使用した「なりすまし広告」による詐欺被害が増加していることを受け、SNS運営事業者に対し、広告主の本人確認などの対策強化を求める文書を送付しました。",
       "classification": {
         "tone": "B",
         "term": "M"
       },
       "karta": {
-        "leadingKana": "や",
-        "phrase": "やるんかい やらんのやったら どいとれや"
+        "leadingKana": "ほ",
+        "phrase": "ホンマかな？ 疑いはらすの 躊躇すな"
       },
-      "commentary": "SNSでのなりすまし広告、見過ごせん問題や。政府の要請は事業者にとって責任の一端やけど、単なる指示待ちで終わらんようにせなあかん。自分の役割を理解しつつも、必要な時は一歩前へ出て信頼築く努力が大事や。焦らず積み重ねる姿勢が、次の信頼を呼び込むで。"
+      "commentary": "SNSで増えるなりすまし広告、急ぎの対応も大事やけど、焦って不確かな対策に走るんは危ないで。情報の真偽を冷静に見極め、確かな基盤を築くことが信頼の商いにつながる。焦らず慎重に進めるのがええ。"
     },
     {
       "source": "LNEWS",
-      "title": "グリーン物流パートナーシップ会議／モスフードサービス、鈴与などの物流改革を表彰",
-      "sourceURL": "https://www.lnews.jp/?p=347305",
-      "summary": "国土交通省と経済産業省は12月23日、東京都千代田区で「2026年度グリーン物流パートナーシップ会議」を開催し、物流分野での環境負荷低減に取り組む事業者を表彰した。モスフードサービスや鈴与などが物流改革の実績を評価され、持続可能な物流促進を目的とした取り組みが紹介された。",
+      "title": "サカイ引越センター／北海道新得町とゼロカーボンシティ宣言の推進に関する協定締結",
+      "sourceURL": "https://www.lnews.jp/?p=379058",
+      "summary": "サカイ引越センターは12月24日、北海道新得町と「ゼロカーボンシティ宣言」の推進に関する協定を締結した。両者は協力して自然環境の保全と地域の経済社会の発展を目指し、環境に配慮した持続可能なまちづくりを進めることを確認した。",
       "classification": {
         "tone": "G",
         "term": "L"
       },
       "karta": {
-        "leadingKana": "ひ",
-        "phrase": "秘密がないのが秘訣"
+        "leadingKana": "い",
+        "phrase": "いつだって  3％と 1/3"
       },
-      "commentary": "物流改革の表彰は、透明な取り組みが信頼を築く一歩や。秘密ごと抱えず、正直に課題と向き合うからこそ持続可能な変化が生まれる。商売は一時の成果より、地道な積み重ねで信頼の輪を広げるんやで。"
+      "commentary": "環境と地域の未来を見据えて、日々の小さな改善と大胆な変革の両方が求められるんや。ゼロカーボンの取り組みも、普段の手間を惜しまず続けることと、時に思い切った一手を打つことが信頼を形づくる。焦らず、着実に進む姿勢が大事やで。"
     },
     {
       "source": "LNEWS",
-      "title": "LNEWS／2026年の年間ニュース記事アクセスランキング発表",
-      "sourceURL": "https://www.lnews.jp/?p=347209",
-      "summary": "LNEWSは2026年に掲載したニュース記事の中で、アクセス数が多かった上位10件を発表した。集計は2026年1月1日から12月22日までの期間に行われ、Googleアナリティクス4を用いてデータを分析している。詳細なランキングや記事内容についてはLNEWSの公式サイトで確認できる。",
+      "title": "国交省／運行管理業務の一元化で規制緩和、営業所間の兼務容認へ",
+      "sourceURL": "https://www.lnews.jp/?p=379056",
+      "summary": "国土交通省は12月23日、運送事業者の運行管理業務を複数営業所で一元化する際の運行管理者の選任基準を緩和する改正案を公表し、意見募集を開始した。これにより、営業所間での運行管理者の兼務が可能となる見込みで、運行管理業務の効率化を図る狙いがある。",
+      "classification": {
+        "tone": "G",
+        "term": "M"
+      },
+      "karta": {
+        "leadingKana": "な",
+        "phrase": "何するか 分からん時は 基礎鍛錬"
+      },
+      "commentary": "運行管理の一元化は効率化狙う動きやけど、慌てず基本を固めるのが大事や。規制緩和で兼務増えても、基礎の管理力と信頼を積み重ねんと、長続きせえへん。焦らず日々の積み重ねが未来の土台やで。"
+    },
+    {
+      "source": "Guardian｜World",
+      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+      "sourceURL": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "summary": "ボストンの連邦地裁判事マイオン・ジョウン氏は、トランプ政権による約4,400人のソマリア難民の強制送還を一時的に差し止める決定を下した。判決は1月8日まで効力を持ち、この間に人権団体が提起した法的異議申立てを審理する予定である。",
       "classification": {
         "tone": "N",
         "term": "S"
@@ -466,22 +481,7 @@
         "leadingKana": "ん",
         "phrase": "ん？ってな  疑問に思うが  金の時"
       },
-      "commentary": "ニュースのアクセス数ランキングは、多くの人の興味や関心を映す鏡やけど、そこに疑問を持つことも大事や。流行や数字だけに流されず、何が本当に価値ある情報か、違和感を感じたら立ち止まって見極める。そうやって日々の積み重ねが信頼の土台になるんやで。"
-    },
-    {
-      "source": "Guardian｜World",
-      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "sourceURL": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "summary": "ボストンの連邦裁判所の判事が、トランプ政権による4,400人以上のソマリア難民の強制送還を一時的に差し止める決定を下した。判事は、難民支援団体が提起した訴訟を検討するため、送還措置を2027年1月8日まで停止すると命じている。この措置は現在継続中である。",
-      "classification": {
-        "tone": "N",
-        "term": "M"
-      },
-      "karta": {
-        "leadingKana": "よ",
-        "phrase": "世の中は 広いんやから 驚くな"
-      },
-      "commentary": "移り変わる政策や判断に戸惑うこともあるけど、世の中は思ったより広くて複雑や。知らんことや初めて見る出来事があっても、それが人の営みの一部やと受け止めて、焦らず次にどう動くかを考えるんが肝心やで。"
+      "commentary": "政策や判断に疑問が湧いたとき、その違和感を放置せず、何が見落とされているのかを探る姿勢が大事や。短期的な結果に踊らされんと、根底の理（ことわり）を見極め、信頼を積み重ねる道を選ぶことで、社会との関係性を大切にするあきんどの心が育つんやで。"
     }
   ]
 }
